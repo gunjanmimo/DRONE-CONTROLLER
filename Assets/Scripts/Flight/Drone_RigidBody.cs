@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 
 [RequireComponent(typeof(Rigidbody))]
@@ -27,8 +24,8 @@ public class Drone_RigidBody : MonoBehaviour
         if (rb)
         {
             rb.mass = weightInLbs * lbsToKg;
-            startDrag = rb.drag;
-            startAngularDrag = rb.angularDrag;
+            startDrag = rb.linearDamping;
+            startAngularDrag = rb.angularDamping;
         }
     }
 
@@ -39,14 +36,14 @@ public class Drone_RigidBody : MonoBehaviour
         {
             return;
         }
-        HandlePysics();
+        HandlePhysics();
     }
 
 
     #endregion
 
     #region custom methods
-    protected virtual void HandlePysics()
+    protected virtual void HandlePhysics()
     {
     }
     #endregion

@@ -1,6 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 
 [RequireComponent(typeof(BoxCollider))]
@@ -24,7 +22,6 @@ public class Drone_Engine : MonoBehaviour, IEngine
 
     public void UpdateEngine(Rigidbody rb, Drone_Input input)
     {
-        //Debug.Log("running engine: " + gameObject.name);
         Vector3 engineForce = Vector3.zero;
         engineForce = transform.up * ((rb.mass * Physics.gravity.magnitude) + (input.Throttle * maxPower)) / 4f;
         rb.AddForce(engineForce, ForceMode.Force);

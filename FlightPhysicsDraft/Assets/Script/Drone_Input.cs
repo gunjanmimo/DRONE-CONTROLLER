@@ -1,11 +1,8 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-
 [RequireComponent(typeof(PlayerInput))]
-public class Drone_Input : MonoBehaviour
+public class Drone_Input : MonoBehaviour, IDroneInput
 {
     #region Variables
     private Vector2 cyclic;
@@ -15,18 +12,7 @@ public class Drone_Input : MonoBehaviour
     public Vector2 Cyclic { get => cyclic; }
     public float Pedals { get => pedals; }
     public float Throttle { get => throttle; }
-
     #endregion
-
-
-    #region Main Methods
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
-    #endregion
-
 
     #region Input Methods
     private void OnCyclic(InputValue value)

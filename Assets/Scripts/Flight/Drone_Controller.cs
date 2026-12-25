@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 
@@ -26,12 +25,16 @@ public class Drone_Controller : Drone_RigidBody
     {
         input = GetComponent<Drone_Input>();
         engines = GetComponentsInChildren<IEngine>().ToList<IEngine>();
+        foreach (Camera view in GetComponentsInChildren<Camera>())
+        {
+            view.gameObject.AddComponent<Drone_Camera>().Follow(transform);
+        }
     }
 
     #endregion
 
     #region custom method
-    protected override void HandlePysics()
+    protected override void HandlePhysics()
     {
         HandleEngines();
         HandleControls();
@@ -39,7 +42,6 @@ public class Drone_Controller : Drone_RigidBody
 
     protected virtual void HandleEngines()
     {
-        // rb.AddForce(Vector3.up * (rb.mass * Physics.gravity.magnitude));
         foreach (IEngine engine in engines)
         {
             engine.UpdateEngine(rb, input);

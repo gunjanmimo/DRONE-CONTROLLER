@@ -1,0 +1,4 @@
+{
+    "name": "DroneController",
+    "references": ["Unity.InputSystem"]
+}

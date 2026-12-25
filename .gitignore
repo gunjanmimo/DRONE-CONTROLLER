@@ -58,3 +58,11 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+# macOS folder settings
+.DS_Store
+
+# Per-user Unity settings
+/[Uu]ser[Ss]ettings/
+
+# Generated solution file
+*.slnx
