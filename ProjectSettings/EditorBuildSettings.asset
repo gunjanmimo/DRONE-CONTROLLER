@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/DroneDelivery.unity
+    guid: a3acefe5db1814258b86b20e756a6ef6
   m_configObjects: {}

@@ -66,3 +66,10 @@ crashlytics-build.properties
 
 # Generated solution file
 *.slnx
+
+# Japanese Otaku City (Unity Asset Store pack, not ours to redistribute)
+/Assets/Game/ThirdParty/ZRNAssets/
+/Assets/Game/ThirdParty/ZRNAssets.meta
+# Where Unity first puts it, before it is moved
+/Assets/ZRNAssets/
+/Assets/ZRNAssets.meta
